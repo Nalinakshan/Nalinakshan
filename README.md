@@ -20,7 +20,8 @@ B.Tech Electronics Engineering student and aspiring **Semiconductor Chip Design 
 
 | Project | Overview |
 | :--- | :--- |
-| **[RISC-V-SoC-PYNQ-Z2](https://github.com/Nalinakshan/RISC-V-SoC-PYNQ-Z2)** | 5-stage pipelined RV32I processor with forwarding & hazard detection on PYNQ-Z2, plus a Zynq-7000 SoC (PicoRV32 + ARM Cortex-A9 over AXI4-Lite @ 100 MHz). |
+| **[RISC-V-SoC-PYNQ-Z2](https://github.com/Nalinakshan/RISC-V-SoC-PYNQ-Z2)** | Zynq-7000 RISC-V SoC integrating PicoRV32 with ARM Cortex-A9 over AXI4-Lite on PYNQ-Z2, closing timing at 100 MHz (+0.951 ns WNS). |
+| **[5-Stage Pipelined RV32I Processor](https://github.com/Nalinakshan)** | 5-stage pipelined 32-bit RISC-V (RV32I) processor with data forwarding and hazard detection implemented in Verilog/SystemVerilog and deployed on PYNQ-Z2. |
 | **[low-power-alu-pd](https://github.com/Nalinakshan/low-power-alu-pd)** | Open-source SkyWater 130nm RTL-to-GDSII flow in OpenROAD evaluating clock gating power and timing trade-offs. |
 | **[Cadence-Virtuoso-6T-SRAM-DC-analysis](https://github.com/Nalinakshan/Cadence-Virtuoso-6T-SRAM-DC-analysis)** | 64-bit (8×8) 6T SRAM array in 45nm CMOS with sense amps, precharge, row decoders, SNM curves, DRC/LVS-clean layout, and parasitic extraction. |
 | **[BPM-Monitoring-System](https://github.com/Nalinakshan/BPM-Monitoring-System)** | Real-time optical heart rate monitoring system built with NI USB-6211 DAQ and custom LabVIEW Virtual Instruments. |
