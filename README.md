@@ -23,8 +23,6 @@ B.Tech Electronics Engineering student and aspiring **Semiconductor Chip Design 
 | **[RISC-V-SoC-PYNQ-Z2](https://github.com/Nalinakshan/RISC-V-SoC-PYNQ-Z2)** | 5-stage pipelined RV32I processor with forwarding & hazard detection on PYNQ-Z2, plus a Zynq-7000 SoC (PicoRV32 + ARM Cortex-A9 over AXI4-Lite @ 100 MHz). |
 | **[low-power-alu-pd](https://github.com/Nalinakshan/low-power-alu-pd)** | Open-source SkyWater 130nm RTL-to-GDSII flow in OpenROAD evaluating clock gating power and timing trade-offs. |
 | **[Cadence-Virtuoso-6T-SRAM-DC-analysis](https://github.com/Nalinakshan/Cadence-Virtuoso-6T-SRAM-DC-analysis)** | 64-bit (8×8) 6T SRAM array in 45nm CMOS with sense amps, precharge, row decoders, SNM curves, DRC/LVS-clean layout, and parasitic extraction. |
-| **[ArrhythmiaEdge](https://github.com/Nalinakshan/ArrhythmiaEdge)** | Offline ECG arrhythmia classifier on C-DAC VEGA ARIES v3.0 (RV32 @ 100 MHz) using integer Pan-Tompkins and a QAT int8 1D-CNN. |
-| **[AnalogHGAT](https://github.com/Nalinakshan/AnalogHGAT)** | Agentic AI tool using a 5-layer Heterogeneous Graph Attention Network to classify 15 SPICE netlist error categories. |
 | **[BPM-Monitoring-System](https://github.com/Nalinakshan/BPM-Monitoring-System)** | Real-time optical heart rate monitoring system built with NI USB-6211 DAQ and custom LabVIEW Virtual Instruments. |
 
 ---
